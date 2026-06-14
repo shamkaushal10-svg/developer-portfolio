@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs><radialGradient id="b"><stop stop-color="#342477"/><stop offset="1" stop-color="#070712"/></radialGradient></defs>
+  <rect width="128" height="128" rx="28" fill="url(#b)"/>
+  <circle cx="64" cy="64" r="38" fill="none" stroke="#8f6bff" stroke-width="2"/>
+  <ellipse cx="64" cy="64" rx="53" ry="20" fill="none" stroke="#56e8ff" stroke-width="2" transform="rotate(-24 64 64)"/>
+  <circle cx="109" cy="42" r="6" fill="#c9ff5b"/>
+  <text x="64" y="78" text-anchor="middle" font-family="Arial" font-size="42" font-weight="700" fill="#fff">S</text>
+</svg>
